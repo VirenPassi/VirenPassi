@@ -23,8 +23,8 @@
 ---
 
 ### 🔨 The Workshop
-* **Open Source Development:** CORE team member for **The Oppia Foundation**. Specializing in resolving continuous integration (CI) flakes, managing pull requests, and developing end-to-end testing infrastructure using Puppeteer and Playwright. Also actively contributing to the **scikit-learn** ecosystem.
-* **Research & R&D:** First Author on research involving hybrid malware detection frameworks. Utilizing ensemble learning (Random Forest, XGBoost) and anomaly override mechanisms (Isolation Forest) to build resilient systems.
+* **Open Source Development:** Core Team Co-Lead for **The Oppia Foundation**. Specializing in resolving continuous integration (CI) flakes, managing pull requests, and developing end-to-end testing infrastructure using Puppeteer and Playwright. Also actively contributing to the **scikit-learn** ecosystem.
+* **Research & R&D:** First Author on multiple research papers covering hybrid malware detection frameworks and computer vision. Utilizing ensemble learning (Random Forest, XGBoost) and deep learning architectures (CNN-RNN, PyTorch) to build resilient systems.
 * **Competitive Engineering:** Focused on "measure twice, cut once" development. Actively solving advanced algorithmic challenges.
 * **Targeting:** Google Summer of Code (GSoC) 2027.
 * **Digital Media & Content Strategy:** Managing the end-to-end production and content strategy for a digital channel focused on mechanical precision. Built a library of 65 total videos (including 22 short-form assets), utilizing hardware-accelerated workflows for high-fidelity recording and rendering.
@@ -45,6 +45,7 @@
 **AI / Machine Learning & Data Science**
 <p align="left">
   <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" />
   <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" />
   <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
@@ -73,7 +74,7 @@
 
 ### 📜 Recent Research & Publications
 
-**[Ensemble-Driven Malware Detection with Anomaly Override Capabilities](https://ieeexplore.ieee.org/document/11431268)** *(Accepted: ICACT 2026)*
+**[Ensemble-Driven Malware Detection with Anomaly Override Capabilities](https://ieeexplore.ieee.org/document/11431268)** *(Published: ICACT 2026)*
 * **Role:** First Author 
 * **Overview:** Engineered a two-stage hybrid framework integrating Random Forest and XGBoost via probabilistic averaging. Implemented an Isolation Forest-based anomaly override to dynamically flag uncertain samples, achieving 91.49% test accuracy and significantly reducing false negatives.
 * **Tech:** `Python`, `XGBoost`, `Isolation Forest`, `ANOVA F-score`
@@ -87,6 +88,11 @@
 * **Role:** First Author
 * **Overview:** Designed an AI-based super-resolution framework specifically tuned for low-power mobile consumer hardware. Conducted a comparative study of CNN-RNN hybrid architectures versus standard Vision Transformers to optimize efficiency.
 * **Tech:** `Python`, `Deep Learning`, `Super-Resolution`
+
+**[SilentWatch: A Novel Frame-Level Time-of-Action Prediction Method for Audio-Agnostic Surveillance](https://drive.google.com/file/d/1Qd5GCAtHZoRk6MU-iS7j6fz5sXAx6qb-/view?usp=sharing)** *(Accepted: ICTC 2026)*
+* **Role:** First Author 
+* **Overview:** Proposed a deep learning framework for frame-level Time-of-Action (ToA) prediction in silent surveillance video. Engineered a dual-head architecture combining a MobileNetV2 spatial encoder with a PyTorch-based LSTM temporal predictor, achieving 90.91% localization accuracy on the SPHAR dataset.
+* **Tech:** `Python`, `PyTorch`, `MobileNetV2`, `LSTM`, `Computer Vision`  
 
 ---
 
