@@ -6,7 +6,7 @@
 <h3 align="center">Digital Craftsman | Computer Science & Engineering | Open Source Contributor</h3>
 
 <p align="center">
-  I'm a CS engineering student (Class of 2027) heavily focused on collaborative software engineering and machine learning research. I treat every project with a craftsman's mindset—bridging the gap between deep theoretical computer science and highly scalable, production-ready code.
+  I'm a CS engineering student (Class of 2027) heavily focused on collaborative software engineering and machine learning research. I treat every project with a craftsman's mindset bridging the gap between deep theoretical computer science and highly scalable, production-ready code.
 </p>
 
 <p align="center">
