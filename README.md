@@ -85,15 +85,15 @@
 - **Overview:** Developed a hybrid deep learning architecture combining Convolutional Neural Networks (CNNs) and Recurrent Neural Networks (RNNs) to capture both spatial and temporal features. Achieved 92.24% test accuracy on the CIFAR-10 dataset, providing a rigorous comparative evaluation against Vision Transformer (ViT) models for multi-class pattern recognition tasks.
 - **Tech:** `Python`, `CNN-RNN`, `Vision Transformers (ViTs)`, `CIFAR-10`
 
+**[SilentWatch: A Novel Frame-Level Time-of-Action Prediction Method for Audio-Agnostic Surveillance](https://ieeexplore.ieee.org/abstract/document/11797375)** *(Published: ICTC 2026)*
+- **Role:** First Author 
+- **Overview:** Proposed a deep learning framework for frame-level Time-of-Action (ToA) prediction in silent surveillance video. Engineered a dual-head architecture combining a MobileNetV2 spatial encoder with a PyTorch-based LSTM temporal predictor, achieving 90.91% localization accuracy on the SPHAR dataset.
+- **Tech:** `Python`, `PyTorch`, `MobileNetV2`, `LSTM`, `Computer Vision`
+
 **[Intelligent Hybrid Image Enhancement for Smart Devices](https://drive.google.com/file/d/1hyMdAYfHZKSOc7qSMUANT7DrmyS1O6Yx/view)** *(Accepted: ICCE-Taiwan IEEE 2026)*
 - **Role:** First Author
 - **Overview:** Designed an AI-based super-resolution framework specifically tuned for low-power mobile consumer hardware. Conducted a comparative study of CNN-RNN hybrid architectures versus standard Vision Transformers to optimize efficiency.
 - **Tech:** `Python`, `Deep Learning`, `Super-Resolution`
-
-**[SilentWatch: A Novel Frame-Level Time-of-Action Prediction Method for Audio-Agnostic Surveillance](https://drive.google.com/file/d/1Qd5GCAtHZoRk6MU-iS7j6fz5sXAx6qb-/view?usp=sharing)** *(Accepted: ICTC 2026)*
-- **Role:** First Author 
-- **Overview:** Proposed a deep learning framework for frame-level Time-of-Action (ToA) prediction in silent surveillance video. Engineered a dual-head architecture combining a MobileNetV2 spatial encoder with a PyTorch-based LSTM temporal predictor, achieving 90.91% localization accuracy on the SPHAR dataset.
-- **Tech:** `Python`, `PyTorch`, `MobileNetV2`, `LSTM`, `Computer Vision`
 
 ---
 
